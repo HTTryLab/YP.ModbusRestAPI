@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/YP.ModbusRestAPI.Demo/YP.ModbusRestAPI.Demo.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/YP.ModbusRestAPI.AspNetCore/YP.ModbusRestAPI.AspNetCore.csproj" />
+    <Project Path="src/YP.ModbusRestAPI.Core/YP.ModbusRestAPI.Core.csproj" />
+    <Project Path="src/YP.ModbusRestAPI.Host/YP.ModbusRestAPI.Host.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/YP.ModbusRestAPI.Tests/YP.ModbusRestAPI.Tests.csproj" />
+  </Folder>
+</Solution>

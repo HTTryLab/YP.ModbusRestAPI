@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <PackageId>YP.ModbusRestAPI.AspNetCore</PackageId>
+    <Title>YP.ModbusRestAPI ASP.NET Core</Title>
+    <Description>为 ASP.NET Core 提供一行接入的 Modbus TCP 转 REST API 端点映射与异常中间件。</Description>
+    <PackageTags>modbus;modbus-tcp;rest;api;aspnetcore;iot</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="/" />
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\YP.ModbusRestAPI.Core\YP.ModbusRestAPI.Core.csproj" />
+  </ItemGroup>
+
+</Project>
